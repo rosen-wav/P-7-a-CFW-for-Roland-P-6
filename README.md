@@ -100,6 +100,7 @@ A pad can play along with the chords of the other pads: the lowest note, the hig
 
 - **Arpeggio speed:** open the mixer (**SHIFT** + key **A**) and go to `A.SPd`, right after `S.ChN`. It runs from `1.4` to `1.32`, with triplets (`t`).
 - **Steps:** the pad writes its own steps next to the chords, including chords already in the pattern. They change when the chords change. Notes you enter on that pad yourself stay.
+- **After deleting the pad's sequence:** choose the mode again and press **ENTER**, even if it is the one already shown. The steps are written again.
 - **Live:** it also works while you play chords on the keyboard. When you record, the steps appear when you let go of the chord.
 - **GATE:** choosing a mode turns GATE on for that pad, so its sound ends with the chord. `OFF` leaves GATE on.
 - **Limits:** up to 8 pads per pattern can follow. The display shows `FULL` when a step has no free place or all 16 voices are taken; the pad then skips the note.
