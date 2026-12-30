@@ -28,6 +28,7 @@ This repository contains only the patcher page. It does not contain Roland's fir
 - `LAST` moves between 16, 32 and 64 steps
 - The microphone is off when you enter sampling mode
 - Lower processor load
+- MFX filter without overload, with its own level setting
 
 ## Install
 
@@ -158,6 +159,7 @@ The volume always drops almost to silence; the shape sets how it comes back. Ope
 - **Last chop:** on a chopped sample, the sample pad plays the last chop you played instead of the first. Each pattern remembers its own.
 - **Poly by default:** every pad starts out polyphonic. If you set a pad to mono, it stays mono after power-off.
 - **Delay and reverb into MFX:** both effects pass through the MFX in stereo, so the MFX processes them too.
+- **Filter level:** the MFX Filter+Drive has more headroom, so delay and reverb do not overload it. To match its volume to the track, open the menu (**SHIFT + OCT+**), go to `F.LEv`, right after `S.SHP`, and choose from `0` to `-24` dB. The default is `-3`. It applies to every pattern and saves itself.
 
 ### Sampling
 
@@ -175,7 +177,7 @@ Hold a sample pad and press **OCT−** to loop a tiny slice of its sample, like 
 
 Export plays the current pattern once for each pad, with that pad alone, so you can record everything in one go and split it on your computer.
 
-1. Open the menu (**SHIFT + OCT+**), go to `EXPt`, right after `S.SHP`, and turn it to `On`.
+1. Open the menu (**SHIFT + OCT+**), go to `EXPt`, right after `F.LEv`, and turn it to `On`.
 2. The display shows how many pads will play, such as `P.05`, and **ENTER** and **EXIT** (keys C♯ and C) blink.
 3. Start recording on your computer, then press **ENTER**. **EXIT** cancels.
 
@@ -198,7 +200,7 @@ The notes in your patterns are saved only when you use WRITE (**SHIFT + TIE**). 
 | Notes, steps and chords in steps | WRITE: `Ptn` (current pattern), `Pt.AL` (all changed patterns) or `ALL` |
 | MFX type and settings | WRITE: `EFCt` (effects only) or `ALL` |
 | Volume of each sample pad, filter, delay and reverb sends, sidechain, chord-following mode and arpeggio speed | By itself, in each pattern |
-| Pattern links, chord banks, last chop, wavetable scan, sidechain shape | By itself |
+| Pattern links, chord banks, last chop, wavetable scan, sidechain shape, filter level | By itself |
 
 ### Settings per pattern
 
@@ -225,7 +227,7 @@ The P-6's normal USB backup and restore also cover pad volumes, chords, chord ba
 | **Sample pad + OCT−** | Wavetable scan on or off |
 | **PLAY + two step buttons**, on the pattern screen | Link or separate two patterns |
 | **KYBD + GATE**, 3 seconds | Clear the pattern's own settings (`P.SEt` on) |
-| **SHIFT + OCT+**, then `PLAy`, `P.SEt`, `S.SHP` or `EXPt` | Start position, settings per pattern, sidechain shape, export |
+| **SHIFT + OCT+**, then `PLAy`, `P.SEt`, `S.SHP`, `F.LEv` or `EXPt` | Start position, settings per pattern, sidechain shape, filter level, export |
 | **SHIFT + key A**, then `S.ChN` or `A.SPd` | Sidechain, arpeggio speed |
 
 ## Display messages
